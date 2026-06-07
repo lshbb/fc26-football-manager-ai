@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Erling Haaland",
+    "club": "Manchester City",
+    "overall": 91,
+    "pace": 89,
+    "shooting": 94,
+    "passing": 65,
+    "dribbling": 80,
+    "defending": 45,
+    "physical": 93
+  },
+  {
+    "name": "Kylian Mbappé",
+    "club": "PSG",
+    "overall": 92,
+    "pace": 97,
+    "shooting": 90,
+    "passing": 80,
+    "dribbling": 92,
+    "defending": 36,
+    "physical": 78
+  },
+  {
+    "name": "Jude Bellingham",
+    "club": "Real Madrid",
+    "overall": 90,
+    "pace": 83,
+    "shooting": 86,
+    "passing": 87,
+    "dribbling": 88,
+    "defending": 78,
+    "physical": 86
+  },
+  {
+    "name": "Vinícius Jr",
+    "club": "Real Madrid",
+    "overall": 89,
+    "pace": 95,
+    "shooting": 84,
+    "passing": 81,
+    "dribbling": 93,
+    "defending": 35,
+    "physical": 70
+  },
+  {
+    "name": "Rodri",
+    "club": "Manchester City",
+    "overall": 91,
+    "pace": 68,
+    "shooting": 80,
+    "passing": 92,
+    "dribbling": 84,
+    "defending": 90,
+    "physical": 88
+  }
+]
